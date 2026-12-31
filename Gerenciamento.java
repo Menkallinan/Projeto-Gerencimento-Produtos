@@ -14,4 +14,31 @@ import javafx.scene.control.TextField;
 import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
-public class 
+public class Gerenciamento extends Application{
+
+
+	public void Start(Stage palco){
+
+		//criação das Labels
+		Label lbProduto = new Label("Produto:");
+		Label lbQuantidade = new label("Quantidade:");
+		Label lbPreco =  new label("Preço:");
+		Label lbPreco =  new label("Status:");
+
+
+		//criação dos campos de Texto
+		TextField txProduto = new TextField();
+		TextField txQuantidade = new TextField();
+		TextField txPreco = new TextField();
+
+		
+
+
+
+	}
+
+	public static void main(String[] args){
+
+		lanch(args);
+	}
+}
