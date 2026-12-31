@@ -1,7 +1,7 @@
 import java.sql.Connection;
 import java.util.List;
 
-public class Main{
+public class Teste{
 
 	private static void mostrarProdutos(ProdutoDAO produtoDAO){
 
